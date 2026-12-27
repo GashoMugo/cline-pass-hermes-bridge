@@ -59,7 +59,7 @@ touch them — the bridge does.
 **2. Clone and start the bridge:**
 
 ```powershell
-git clone https://github.com/gashotoxic/cline-pass-hermes-bridge.git
+git clone https://github.com/GashoMugo/cline-pass-hermes-bridge.git
 cd cline-pass-hermes-bridge
 .\Install.ps1            # checks prerequisites, starts the bridge
 # optional, auto-start at every logon:
